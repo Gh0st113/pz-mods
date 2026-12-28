@@ -36,4 +36,5 @@ Steam upload history: **1.1.0** (first) → **1.2.2** (second) → **1.2.8** (th
 
 List only the changes **since the Live-on-Steam version** — i.e. `git log <live-tag>..HEAD`.
 Do **not** list features that already shipped in the live version. The full per-version
-history lives in `MilkIntoBarrel/CHANGELOG.md` and in the Workshop page description.
+history lives in `MilkIntoBarrel/CHANGELOG.md` only: the Workshop page description has no
+changelog section.
